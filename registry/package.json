@@ -5,18 +5,18 @@
   "type": "module",
   "description": "Canonical source of the Chartpatch registry blocks. Not published; built into shadcn registry JSON.",
   "dependencies": {
-    "@assistant-ui/react": "0.15.32",
+    "@assistant-ui/react": "0.16.0",
     "@chartpatch/agent": "workspace:0.1.0-preview.2",
     "@chartpatch/assistant-ui": "workspace:0.1.0-preview.2",
     "@chartpatch/bi-kit": "workspace:0.1.0-preview.2",
     "@chartpatch/cache": "workspace:0.1.0-preview.2",
     "@chartpatch/core": "workspace:0.1.0-preview.2",
     "@chartpatch/react": "workspace:0.1.0-preview.2",
-    "lucide-react": "1.68.0",
+    "lucide-react": "1.96.0",
     "react": "19.3.1",
-    "recharts": "3.8.0"
+    "recharts": "3.11.3"
   },
   "devDependencies": {
-    "@types/react": "19.3.0"
+    "@types/react": "19.3.4"
   }
 }
